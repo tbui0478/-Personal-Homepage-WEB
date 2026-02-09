@@ -1,0 +1,268 @@
+/* root - easy to manage/change color */
+:root {
+    --bg-color: #282e37;
+    --bg-second: rgb(59, 69, 85);
+    --card-color: #1e293b;
+    --primary: #658edb;
+    --text: #f1f5f9;
+}
+
+/* set to default */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* body page */
+body {
+    font-family: "Lucida Console", "Courier New", monospace;
+    background: var(--bg-color);
+    color: var(--text);
+}
+
+/* header / nav */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgb(24, 24, 24);
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+nav a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+
+/* sections */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10%;
+    padding-top: 80px; 
+}
+
+
+/* home page */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-color);
+}
+.home-left {
+    max-width: 700px;
+}
+
+.welcome {
+    font-size: 20px;
+    padding-bottom: 20px;
+}
+
+.header {
+    font-size: 60px;
+    padding-bottom: 20px;
+}
+
+.intro {
+    font-size: 20px;
+}
+
+.home-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 50%;
+    border: 4px solid var(--primary);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+
+/* about page */
+.about {
+    display: flex;
+    justify-content: space-between;
+    background: var(--bg-second);
+}
+
+.about-left {
+    max-width: 500px;
+}
+
+.about-right {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--card-color);
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+/* coursework page */
+.coursework {
+    flex-direction: column;
+}
+
+.course-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.course-card {
+    background: var(--card-color);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.title {
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+.project {
+    font-size: 15px;
+    padding: 20px;
+    color: var(--text);
+}
+
+.course-picture {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.course-picture img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+
+/* interests page */
+.interests {
+    flex-direction: column;
+    background: var(--bg-second);
+}
+
+.interest-box {
+    background: var(--card-color);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.interest-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+/* contact page */
+.contact {
+    flex-direction: column;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-card {
+    background: var(--card-color);
+    padding: 20px;
+    border-radius: 50%;
+    width: 250px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.contact-header {
+    padding: 20px;
+    font-size: 20px;
+}
+
+.contact-msg {
+    font-size: 15px;
+}
+
+.contact-card:hover {
+    border: 4px solid var(--primary);
+}
+
+.contact-card img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+
+/* footer / end */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgb(24, 24, 24);
+}
